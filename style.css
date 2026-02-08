@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+section {
+  border: 1px solid black;
+  margin-bottom: 2rem;
+}
+
+section {
+  width: 100%;
+  border: 1px solid black;
+  margin-bottom: 2rem;
+  padding-left: 0.6rem;
+}
+
+.test {
+  color: black;
+  background-color: pink;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 45px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px;
+  border: 2px solid pink;
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+  height: 30px;
+  line-height: 30px;
+  display: inline-flex;
+  justify-content: center; /* vandret */
+  align-items: center; /* lodret */
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: rgb(175, 84, 183);
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.lille-billede {
+  width: 400px;
+}
+
+.windowscomp {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+}
